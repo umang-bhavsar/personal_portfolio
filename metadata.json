@@ -1,0 +1,8 @@
+{
+  "name": "Nexus Portfolio - AI Powered",
+  "description": "A futuristic, sleek portfolio website featuring an interactive particle background and a Gemini-powered AI career assistant that knows everything about my journey.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
